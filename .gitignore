@@ -1,0 +1,13 @@
+.env
+.venv
+__pycache__/
+.pytest_cache
+.coverage
+.coverage.*
+.coverage.xml
+.coverage.json
+.coverage.yaml
+.coverage.yml
+.coverage.html
+.coverage.json.gz
+.coverage.json.bz2
